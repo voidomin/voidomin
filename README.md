@@ -131,7 +131,7 @@ $ whoami --verbose
 
 <!--START_SECTION:activity-->
 
-1. ❌ Merged PR [#87](https://github.com/voidomin/AlignX/pull/87) in [voidomin/AlignX](https://github.com/voidomin/AlignX)
+1. ❌ Merged PR [#4](https://github.com/voidomin/taal-lipi-studio/pull/4) in [voidomin/taal-lipi-studio](https://github.com/voidomin/taal-lipi-studio)
 
 <!--END_SECTION:activity-->
 
